@@ -1,0 +1,137 @@
+:root {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --primary-color: #4CAF50;
+  --secondary-color: #FF5722;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  transition: all 0.5s ease;
+}
+
+body.dark-mode {
+  --bg-color: #121212;
+  --text-color: #ffffff;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: var(--primary-color);
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: var(--secondary-color);
+  transition: 0.3s;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Buttons */
+.btn {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  background-color: var(--secondary-color);
+}
+
+/* Skills */
+.skill {
+  margin: 15px 0;
+}
+
+.bar {
+  width: 100%;
+  background-color: #ddd;
+  height: 12px;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+.progress {
+  height: 100%;
+  background-color: var(--secondary-color);
+  width: 0;
+  border-radius: 8px;
+  animation: fill 2s forwards;
+}
+
+@keyframes fill {
+  from { width: 0; }
+  to { width: 90%; } /* Adjust inline per skill */
+}
+
+/* Lists */
+ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+/* Links */
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--secondary-color);
+  text-decoration: underline;
+}
+
+/* Dark/Light Mode Toggle Button */
+#toggle-theme {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Project hover effect */
+.project {
+  margin: 20px 0;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+/* Responsive */
+@media screen and (max-width:768px) {
+  nav {
+    flex-direction: column;
+  }
+  section {
+    padding: 40px 15px;
+  }
+}
